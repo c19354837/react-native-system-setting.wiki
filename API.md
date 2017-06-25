@@ -1,8 +1,8 @@
 ## API
 
-**All are static method**
+**All are static method, and all GET mothods return a promise**
 
-`getVolume()`
+`getVolume():Promise`
 
 Get the system volume.
 
@@ -18,7 +18,7 @@ Listen the volume changing, and it will return the listener. More info see [the 
 
 Remove listener when it no longer needed.
 
-`getBrightness()`
+`getBrightness():Promise`
 
 Get the system brightness.
 
@@ -31,7 +31,7 @@ Set the system brightness by specified value, from 0 to 1. 0 for brightless, and
 In Android, if the screen mode is auto, SystemSetting.setBrightness() will not work.
 You can call this to change the screen mode to MANUAL first.
 
-`getScreeenMode()`
+`getScreeenMode():Promise`
 
 (Only for Android, iOS will return -1). Get the screen mode, 0 is manual, while 1 is automatic.
 
@@ -47,7 +47,7 @@ You can call this to change the screen mode to MANUAL first.
 
 It will save current brightness and screen mode.
 
-`restoreBrightness()`
+`restoreBrightness():Promise`
 
 Restore brightness and screen mode back to saveBrightness(). While iOS only restore the brightness, Android will restore both. You should call this before setBrightness() or setBrightnessForce(). It will return the saved brightness.
 
@@ -55,7 +55,7 @@ Restore brightness and screen mode back to saveBrightness(). While iOS only rest
 
 **since 1.0.4**
 
-`isWifiEnabled()`
+`isWifiEnabled():Promise`
 
 Get wifi state, true if wifi is on.
 
