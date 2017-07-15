@@ -69,8 +69,7 @@ It will open wifi if the wifi is off, and close wifi when the wifi is on now. Wh
 
 `switchWifiSilence(complete)`
 
-It will open wifi if the wifi is off, and close wifi when the wifi is on now. When it has done, the `complete` will be call.
-
+It will open wifi if the wifi is off, and close wifi when the wifi is on now. When it has done, the `complete` will be call.<br/>
 In android, it's done programmatically. In iOS, I cannot do that by code for system limiting, so it just calls `switchWifi(complete)`.
 
 `switchWifi(complete)` 
@@ -83,4 +82,4 @@ Get location state, true if location is on.
 
 `switchLocation(complete)`
 
-It will open **App Setting Page**, and you can change it by yourself.
+It will open **System Location Setting Page**, and you can change it by yourself.
