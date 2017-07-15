@@ -63,3 +63,24 @@ Get wifi state, true if wifi is on.
 
 It will open wifi if the wifi is off, and close wifi when the wifi is on now. When it has done, the `complete` will be call.
 
+---
+
+**since 1.0.5**
+
+`switchWifiSilence(complete)`
+
+It will open wifi if the wifi is off, and close wifi when the wifi is on now. When it has done, the `complete` will be call.
+
+In android, it's done programmatically. In iOS, I cannot do that by code for system limiting, so it just calls `switchWifi(complete)`.
+
+`switchWifi(complete)` 
+
+It's a little different from `switchWifiSilence()`. It will open **System Wifi Settings Page**, and you can open the wifi by yourself.
+
+`isLocationEnabled():Promise`
+
+Get location state, true if location is on.
+
+`switchLocation(complete)`
+
+It will open **App Setting Page**, and you can change it by yourself.
