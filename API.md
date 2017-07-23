@@ -61,7 +61,7 @@ Get wifi state, true if wifi is on.
 
 `switchWifi(complete)`
 
-It will open wifi if the wifi is off, and close wifi when the wifi is on now. When it has done, the `complete` will be call.
+It will open wifi if the wifi is off, and close it when it's on now. When it has done, the `complete` will be call.
 
 ---
 
@@ -82,4 +82,16 @@ Get location state, true if location is on.
 
 `switchLocation(complete)`
 
-It will open **System Location Setting Page**, and you can change it by yourself.
+It will open **System Location Setting Page**, and you can change it by yourself. When come back to the app, the `complete` will be call.
+
+---
+
+**since 1.0.6**
+
+`isBluetoothEnabled():Promise`
+
+Get bluetooth state, true if bluetooth is on.
+
+`switchBluetooth(complete)`
+
+It will open **System Bluetooth Setting Page**, and you can change it by yourself. When come back to the app, the `complete` will be call.
