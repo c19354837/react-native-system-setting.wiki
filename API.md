@@ -2,13 +2,21 @@
 
 **All are static method, and all GET mothods return a promise**
 
-`getVolume():Promise`
+`getVolume(type:String):Promise`
 
-Get the system volume.
+Get the system volume. 
 
-`setVolume(val:float)`
+> `type` is optional, and it only works in Android since V 1.0.8.
+> 
+> `type` must be one of `'music', 'call', 'system', 'ring', 'alarm', 'notification'`
+ 
+`setVolume(val:float, type:String)`
 
 Set the system volume by specified value, from 0 to 1. 0 for mute, and 1 is max volume.
+
+> `type` is optional, and it only works in Android since V 1.0.8.
+> 
+> `type` must be one of `'music', 'call', 'system', 'ring', 'alarm', 'notification'`
 
 `addVolumeListener(callback)`
 
